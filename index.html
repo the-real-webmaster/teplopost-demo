@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 </head>
 <body class="p-home">
 <a class="skip" href="#main">К содержанию</a>
@@ -20,13 +20,15 @@
   <div class="wrap hdr__in">
     <a class="logo" href="./" aria-label="САТУРН, на главную"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M22 10.5c-1.2-1.6-3.2-2.5-5.6-2.5-3.6 0-6 1.9-6 4.6 0 5.6 11.4 3.2 11.4 8.4 0 2.6-2.4 4.5-6 4.5-2.6 0-4.8-1-6-2.8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span class="logo__t"><b>САТУРН</b><small>электропривод</small></span></a>
     <nav class="hdr__nav" aria-label="Основное меню"><ul><li><a href="./" aria-current="page">Главная</a></li><li><a href="https://www.teplopost.ru/prising.htm">Цены</a></li><li><a href="https://www.teplopost.ru/catalog.html">Каталог</a></li><li><a href="https://www.teplopost.ru/servis.htm">Услуги</a></li><li><a href="https://www.teplopost.ru/news.htm">Новости</a></li><li><a href="https://www.teplopost.ru/kontakt.htm">Контакты</a></li></ul></nav>
-    <a class="btn btn--acc hdr__btn" href="https://www.teplopost.ru/kontakt.htm">Контакты</a>
+    <a class="hdr__tel" href="tel:+79166012282" aria-label="Позвонить: +7 (916) 601-22-82"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.2 2.5 8 6.4 6.6 7.6a10 10 0 0 0 5.8 5.8l1.2-1.4 3.9 1.8-.6 2.9a1.6 1.6 0 0 1-1.7 1.2C9.3 17.4 2.6 10.7 2.1 4.8a1.6 1.6 0 0 1 1.2-1.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span>+7 (916) 601-22-82</span></a>
+    <button class="btn btn--acc hdr__btn" type="button" data-cb>Обратный звонок</button>
     <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
   </div>
 </header>
 <div class="sheet" id="sheet" hidden>
   <nav aria-label="Меню"><ul class="sheet__nav"><li><a href="./">Главная</a></li><li><a href="https://www.teplopost.ru/prising.htm">Цены</a></li><li><a href="https://www.teplopost.ru/catalog.html">Каталог</a></li><li><a href="https://www.teplopost.ru/servis.htm">Услуги</a></li><li><a href="https://www.teplopost.ru/news.htm">Новости</a></li><li><a href="https://www.teplopost.ru/kontakt.htm">Контакты</a></li></ul><ul class="sheet__sub"><li><a href="https://www.teplopost.ru/our_company.htm">О нас</a></li><li><a href="https://www.teplopost.ru/decisions.htm">Решения</a></li><li><a href="https://www.teplopost.ru/doc.htm">Документация</a></li><li><a href="https://www.teplopost.ru/sartifikat.htm">Сертификаты</a></li><li><a href="https://www.teplopost.ru/partners.htm">Партнеры</a></li></ul></nav>
-  <div class="sheet__btns"><a class="btn btn--acc" href="https://www.teplopost.ru/kontakt.htm">Контакты</a><a class="btn btn--line" href="https://www.teplopost.ru/prising.htm">Цены</a></div>
+  <a class="sheet__tel" href="tel:+79166012282"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.2 2.5 8 6.4 6.6 7.6a10 10 0 0 0 5.8 5.8l1.2-1.4 3.9 1.8-.6 2.9a1.6 1.6 0 0 1-1.7 1.2C9.3 17.4 2.6 10.7 2.1 4.8a1.6 1.6 0 0 1 1.2-1.7z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>+7 (916) 601-22-82</a>
+  <div class="sheet__btns"><button class="btn btn--acc" type="button" data-cb>Обратный звонок</button><a class="btn btn--line" href="https://www.teplopost.ru/prising.htm">Цены</a></div>
 </div>
 <main id="main">
 <section class="hero">
@@ -139,6 +141,7 @@
       <div class="ftr__brand">
         <a class="logo logo--light" href="./" aria-label="САТУРН, на главную"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M22 10.5c-1.2-1.6-3.2-2.5-5.6-2.5-3.6 0-6 1.9-6 4.6 0 5.6 11.4 3.2 11.4 8.4 0 2.6-2.4 4.5-6 4.5-2.6 0-4.8-1-6-2.8" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span class="logo__t"><b>САТУРН</b><small>электропривод</small></span></a>
         <p>Электропривод и пневмопривод: производство и продажа.</p>
+        <address class="ftr__addr"><span class="ftr__h">Адрес</span>г.&nbsp;Москва, Варшавское ш., м.&nbsp;Южная, 1-ый&nbsp;Дорожный&nbsp;пр-д, д.9</address>
       </div>
       <div><div class="ftr__h">Разделы</div><ul><li><a href="./">Главная</a></li><li><a href="https://www.teplopost.ru/prising.htm">Цены</a></li><li><a href="https://www.teplopost.ru/catalog.html">Каталог</a></li><li><a href="https://www.teplopost.ru/servis.htm">Услуги</a></li><li><a href="https://www.teplopost.ru/news.htm">Новости</a></li><li><a href="https://www.teplopost.ru/kontakt.htm">Контакты</a></li></ul></div>
       <div><div class="ftr__h">Компания</div><ul><li><a href="https://www.teplopost.ru/our_company.htm">О нас</a></li><li><a href="https://www.teplopost.ru/decisions.htm">Решения</a></li><li><a href="https://www.teplopost.ru/doc.htm">Документация</a></li><li><a href="https://www.teplopost.ru/sartifikat.htm">Сертификаты</a></li><li><a href="https://www.teplopost.ru/partners.htm">Партнеры</a></li></ul></div>
@@ -156,11 +159,29 @@
     <div class="ftr__bottom"><span>Электропривод САТУРН</span><a href="https://www.teplopost.ru/kontakt.htm">Контакты</a></div>
   </div>
 </footer>
+<dialog class="cb" id="cb" aria-labelledby="cbTitle">
+  <button class="lb__x cb__x" type="button" aria-label="Закрыть">×</button>
+  <form class="cb__form" id="cbForm" novalidate>
+    <div class="cb__t" id="cbTitle">Обратный звонок</div>
+    <p class="cb__lead">Оставьте номер телефона, и мы вам перезвоним.</p>
+    <label class="fld"><span>Ваше имя</span><input type="text" name="name" autocomplete="name" maxlength="60"></label>
+    <label class="fld"><span>Телефон <i aria-hidden="true">*</i></span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="cbErr"></label>
+    <label class="chk"><input type="checkbox" name="agree" required><span>Согласен на обработку персональных данных</span></label>
+    <p class="cb__err" id="cbErr" role="alert" hidden></p>
+    <button class="btn btn--acc cb__go" type="submit">Перезвоните мне</button>
+    <p class="cb__or">или позвоните: <a href="tel:+79166012282">+7 (916) 601-22-82</a></p>
+  </form>
+  <div class="cb__done" id="cbDone" hidden>
+    <p class="cb__t">Это демо-версия сайта</p>
+    <p>Заявка из демо не отправляется. Чтобы связаться с нами, позвоните: <a href="tel:+79166012282">+7 (916) 601-22-82</a></p>
+    <button class="btn btn--line" type="button" data-cb-close>Закрыть</button>
+  </div>
+</dialog>
 <dialog class="lb" id="lb" aria-label="Просмотр фото">
   <button class="lb__x" type="button" aria-label="Закрыть">×</button>
   <img class="lb__img" alt="">
   <p class="lb__cap"></p>
 </dialog>
-<script src="assets/app.js?v=3"></script>
+<script src="assets/app.js?v=4"></script>
 </body>
 </html>
