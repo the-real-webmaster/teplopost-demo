@@ -256,6 +256,10 @@ body.menu-open{overflow:hidden}
 .lb[open]{display:flex;flex-direction:column}
 .lb__img{max-width:100%;max-height:calc(92vh - 70px);width:auto;margin:0 auto;object-fit:contain}
 .lb__cap{margin:0;padding:14px 64px 16px 20px;font-size:14.5px;border-top:1px solid var(--line)}
+.lb.is-loading{min-width:min(320px,90vw);min-height:240px}
+.lb.is-loading .lb__img{opacity:0}
+.lb.is-loading::after{content:"";position:absolute;left:50%;top:calc(50% - 24px);width:32px;height:32px;margin-left:-16px;border:3px solid var(--line);border-top-color:var(--acc-2);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 .lb__x{position:absolute;top:8px;right:8px;z-index:2;width:44px;height:44px;border:0;background:var(--ink);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .lb__x:hover{background:var(--acc);color:var(--ink)}
 
